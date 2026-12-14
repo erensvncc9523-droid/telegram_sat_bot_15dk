@@ -1,5 +1,5 @@
 yfinance
-tvdatafeed @ git+https://github.com/rongardF/tvdatafeed.git
+tradingview-datafeed
 pandas
 numpy
 openpyxl
